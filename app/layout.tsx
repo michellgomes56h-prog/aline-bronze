@@ -93,7 +93,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     >
       <head>
         {/* Marca que o JS está ativo: só então as entradas animadas começam escondidas. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {/* Trava de segurança: se o JS não hidratar em 3s (navegador antigo, rede ruim), mostra tudo sem animação. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "var d=document.documentElement;if('IntersectionObserver'in window){d.classList.add('js');setTimeout(function(){if(!window.__hidratou)d.classList.remove('js')},3000)}",
+          }}
+        />
       </head>
       <body className="antialiased">
         <a

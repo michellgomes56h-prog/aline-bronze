@@ -38,7 +38,10 @@ export function Reveal({
   as?: "div" | "li" | "p" | "span";
 }) {
   const ref = React.useRef<HTMLElement>(null);
-  React.useEffect(() => (ref.current ? observar(ref.current) : undefined), []);
+  React.useEffect(() => {
+    (window as unknown as { __hidratou?: boolean }).__hidratou = true;
+    return ref.current ? observar(ref.current) : undefined;
+  }, []);
   return (
     <Tag
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
