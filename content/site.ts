@@ -166,7 +166,7 @@ export const cuidadoIncluso = {
 
 export const espaco = [
   {
-    src: "/imagens/espaco-recepcao-fenix.jpg",
+    src: "/imagens/espaco-recepcao-fenix-hd.jpg",
     alt: "Recepção da Aline Bronze com poltrona creme, coluna dourada com a logo e a parede da Cabine Fênix",
     legenda: "Recepção · Cabine Fênix – Bronzeamento Premium",
   },
