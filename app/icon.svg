@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C7A2E"/><stop offset=".35" stop-color="#E8CC7A"/><stop offset=".55" stop-color="#C9A24B"/><stop offset=".75" stop-color="#F5E3A8"/><stop offset="1" stop-color="#9C7A2E"/></linearGradient>
+<radialGradient id="b" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#FFF3C4"/><stop offset=".45" stop-color="#E8CC7A"/><stop offset="1" stop-color="#9C7A2E"/></radialGradient></defs>
+<rect width="64" height="64" rx="14" fill="#3B2418"/>
+<path fill="url(#g)" d="M30.75 15.05L32.00 2.00L33.25 15.05Z M37.56 15.94L41.18 9.83L39.43 16.71Z M43.11 19.13L53.21 10.79L44.87 20.89Z M47.29 24.57L54.17 22.82L48.06 26.44Z M48.95 30.75L62.00 32.00L48.95 33.25Z M48.06 37.56L54.17 41.18L47.29 39.43Z M44.87 43.11L53.21 53.21L43.11 44.87Z M39.43 47.29L41.18 54.17L37.56 48.06Z M33.25 48.95L32.00 62.00L30.75 48.95Z M26.44 48.06L22.82 54.17L24.57 47.29Z M20.89 44.87L10.79 53.21L19.13 43.11Z M16.71 39.43L9.83 41.18L15.94 37.56Z M15.05 33.25L2.00 32.00L15.05 30.75Z M15.94 26.44L9.83 22.82L16.71 24.57Z M19.13 20.89L10.79 10.79L20.89 19.13Z M24.57 16.71L22.82 9.83L26.44 15.94Z"/>
+<circle cx="32" cy="32" r="12.5" fill="url(#b)"/>
+</svg>

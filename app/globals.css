@@ -1,26 +1,343 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "maplibre-gl/dist/maplibre-gl.css";
 
+/* ───────────────────────── Tokens da marca ───────────────────────── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --creme: #f9e9dd;
+  --champanhe: #f3e3cf;
+  --marmore: #fbf7f2;
+  --chocolate: #3b2418;
+  --chocolate-suave: #6b4a38;
+  --dourado: #c9a24b;
+  --dourado-claro: #e8cc7a;
+  --dourado-escuro: #9c7a2e;
+  /* Dourado para TEXTO PEQUENO sobre fundo claro (contraste AA 5,3:1 sobre creme). */
+  --dourado-texto: #7a5a1c;
+
+  --gradiente-metalico: linear-gradient(
+    135deg,
+    #9c7a2e 0%,
+    #e8cc7a 35%,
+    #c9a24b 55%,
+    #f5e3a8 75%,
+    #9c7a2e 100%
+  );
+  --sombra-quente: 0 20px 50px -20px rgba(59, 36, 24, 0.25);
+  --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* nomes que os componentes shadcn esperam */
+  --background: var(--creme);
+  --foreground: var(--chocolate);
+  --primary: var(--dourado);
+  --border: rgba(201, 162, 75, 0.35);
+  --ring: var(--dourado);
 }
 
 @theme inline {
+  --color-creme: var(--creme);
+  --color-champanhe: var(--champanhe);
+  --color-marmore: var(--marmore);
+  --color-chocolate: var(--chocolate);
+  --color-chocolate-suave: var(--chocolate-suave);
+  --color-dourado: var(--dourado);
+  --color-dourado-claro: var(--dourado-claro);
+  --color-dourado-escuro: var(--dourado-escuro);
+  --color-dourado-texto: var(--dourado-texto);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), "Times New Roman", serif;
+  --font-script: var(--font-great-vibes), cursive;
+
+  --shadow-quente: var(--sombra-quente);
+  --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ───────────────────────── Base ───────────────────────── */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--creme);
+  color: var(--chocolate);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+section[id],
+[data-ancora] {
+  scroll-margin-top: 4.5rem;
+}
+
+::selection {
+  background: var(--dourado-claro);
+  color: var(--chocolate);
+}
+
+:focus-visible {
+  outline: 2px solid var(--dourado);
+  outline-offset: 3px;
+}
+
+/* ───────────────────────── Utilitários da marca ───────────────────────── */
+@utility filete-metalico {
+  background-image: var(--gradiente-metalico);
+}
+
+@utility texto-metalico {
+  background-image: var(--gradiente-metalico);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Borda de 1px com gradiente metálico (usa padding-box + border-box) */
+@utility borda-metalica {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--marmore), var(--marmore)) padding-box,
+    var(--gradiente-metalico) border-box;
+}
+
+@utility sombra-quente {
+  box-shadow: var(--sombra-quente);
+}
+
+/* ───────────────────────── Animações ───────────────────────── */
+
+/* Brilho que passa uma vez pela logo da hero (máscara com gradiente) */
+.logo-brilho {
+  position: relative;
+}
+.logo-brilho::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 38%,
+    rgba(255, 250, 232, 0.85) 50%,
+    transparent 62%
+  );
+  background-size: 250% 100%;
+  background-position: 150% 0;
+  -webkit-mask-image: var(--logo-mask);
+  mask-image: var(--logo-mask);
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  animation: logo-brilho 1.8s var(--ease-lux) 0.9s 1 both;
+}
+@keyframes logo-brilho {
+  from {
+    background-position: 150% 0;
+  }
+  to {
+    background-position: -50% 0;
+  }
+}
+
+/* Entrada da hero (CSS puro: roda antes da hidratação, bom para o LCP) */
+@keyframes hero-entra {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes hero-logo {
+  /* começa já visível (opacidade 0.01 conta como pintura para o LCP) */
+  from {
+    opacity: 0.01;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.hero-logo {
+  animation: hero-logo 1.3s var(--ease-lux) both;
+}
+.hero-entra {
+  animation: hero-entra 0.7s var(--ease-lux) both;
+}
+
+/* Entradas ao rolar (components/ui/reveal.tsx). Só escondem com JS ativo. */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(var(--reveal-y, 14px));
+  transition:
+    opacity 0.65s var(--ease-lux) var(--reveal-delay, 0s),
+    transform 0.65s var(--ease-lux) var(--reveal-delay, 0s);
+}
+.js .reveal[data-visivel="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+/* Slides laterais do carrossel: mídia mais apagada, texto ainda legível (AA) */
+[data-inativo="true"] .slide-midia {
+  opacity: 0.75;
+}
+[data-inativo="true"] .slide-texto {
+  color: var(--chocolate);
+}
+.slide-midia,
+.slide-texto {
+  transition:
+    opacity 0.5s var(--ease-lux),
+    color 0.5s var(--ease-lux);
+}
+
+/* Shimmer diagonal do slide ativo do carrossel */
+@keyframes shimmer-slide {
+  from {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  to {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+.shimmer-uma-vez {
+  animation: shimmer-slide 1.2s var(--ease-lux) 0.15s 1 both;
+}
+
+/* Indicador de rolagem da hero */
+@keyframes rolagem {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+  }
+  45% {
+    transform: scaleY(1);
+    transform-origin: top;
+  }
+  55% {
+    transform: scaleY(1);
+    transform-origin: bottom;
+  }
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+  }
+}
+.indicador-rolagem {
+  animation: rolagem 2.4s var(--ease-lux) infinite;
+}
+
+/* Anel do pino do mapa */
+@keyframes pulso-pino {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+.pino-pulso {
+  animation: pulso-pino 2.6s ease-out infinite;
+}
+
+/* ───────────────────────── MapLibre (paleta da marca) ───────────────────────── */
+.mapa-aline .maplibregl-ctrl-group {
+  background: rgba(251, 247, 242, 0.95);
+  border: 1px solid rgba(201, 162, 75, 0.55);
+  border-radius: 12px;
+  box-shadow: none;
+  overflow: hidden;
+}
+.mapa-aline .maplibregl-ctrl-group button {
+  width: 36px;
+  height: 36px;
+}
+.mapa-aline .maplibregl-ctrl-group button + button {
+  border-top: 1px solid rgba(201, 162, 75, 0.35);
+}
+.mapa-aline .maplibregl-ctrl-attrib {
+  background: rgba(251, 247, 242, 0.85);
+  color: var(--chocolate-suave);
+  font-size: 10px;
+}
+.mapa-aline .maplibregl-ctrl-attrib a {
+  color: var(--chocolate-suave);
+}
+.mapa-aline .maplibregl-cooperative-gesture-screen {
+  background: rgba(59, 36, 24, 0.72);
+  color: var(--creme);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  padding: 1.5rem;
+  border-radius: 1rem;
+}
+.mapa-aline .maplibregl-popup-content {
+  background: var(--marmore);
+  color: var(--chocolate);
+  border: 1px solid rgba(201, 162, 75, 0.55);
+  border-radius: 16px;
+  padding: 16px 40px 16px 18px;
+  box-shadow: var(--sombra-quente);
+  font-family: var(--font-sans);
+}
+.mapa-aline .maplibregl-popup-tip {
+  border-top-color: var(--marmore) !important;
+  border-bottom-color: var(--marmore) !important;
+}
+.mapa-aline .maplibregl-popup-close-button {
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  color: var(--chocolate-suave);
+  border-radius: 999px;
+  top: 2px;
+  right: 2px;
+}
+.mapa-aline .maplibregl-marker {
+  cursor: pointer;
+}
+
+/* ───────────────────────── Movimento reduzido ───────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .hero-logo,
+  .hero-entra {
+    animation: none !important;
+  }
+  .js .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .logo-brilho::after,
+  .shimmer-uma-vez,
+  .indicador-rolagem,
+  .pino-pulso {
+    animation: none !important;
+    display: none;
+  }
 }

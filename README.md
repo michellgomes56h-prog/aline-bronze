@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aline Bronze · Banhos & Spa Corporais
 
-## Getting Started
+Site institucional (Next.js 15 + TypeScript + Tailwind CSS 4, estrutura shadcn/ui).
 
-First, run the development server:
+## Rodar
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build && npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`predev`/`prebuild` copiam o worker do MapLibre para `public/vendor/` (o bundler não o encontra sozinho).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Em produção, defina `NEXT_PUBLIC_SITE_URL` com o domínio final (ex.: `https://alinebronze.com.br`) para
+o Open Graph e o JSON-LD saírem com o endereço certo. Na Vercel isso é automático.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Onde editar
 
-## Learn More
+| O quê | Arquivo |
+|---|---|
+| Contatos, endereço, coordenadas, horários, serviços, itens inclusos, legendas do espaço, crédito do rodapé | `content/site.ts` |
+| Textos sugeridos para a Aline revisar | procure `TEXTO SUGERIDO` |
+| Fotos que faltam | procure `TROCAR:` (espaço e resultados) |
+| Cores e animações | `app/globals.css` |
 
-To learn more about Next.js, take a look at the following resources:
+## Estrutura
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `components/sections/` — uma seção por arquivo (header, hero, sobre, serviços, cuidado, galerias, curso, horários, onde-estamos, rodapé, botão flutuante)
+- `components/booking/` — janela de agendamento (envia pelo WhatsApp)
+- `components/ui/` — ShinyButton, carrossel dourado, calendário, placeholder de foto, ícones, textura de mármore
+- `lib/horarios.ts` — status "Aberto/Fechado" e horários disponíveis, sempre no fuso `America/Porto_Velho`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Coordenadas
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`-8.7649088, -63.8976112` — da ficha do Google do próprio estabelecimento (R. Joaquim Nabuco, 1919 – Areal,
+CEP 76801-101), conferidas contra a geometria da Rua Joaquim Nabuco no OpenStreetMap.
