@@ -190,6 +190,7 @@ export const navLinks = [
 ] as const;
 
 export const mensagens = {
+  agendar: "Olá, Aline! Vim pelo site e gostaria de agendar um horário.",
   consulta: (servico: string) =>
     `Olá, Aline! Gostaria de saber o valor de *${servico}*.`,
   curso:

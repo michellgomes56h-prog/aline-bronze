@@ -1,7 +1,8 @@
 "use client";
 
 import { BrandShinyButton } from "@/components/ui/brand-button";
-import { useBooking } from "./booking-context";
+import { mensagens } from "@/content/site";
+import { abrirWhatsApp } from "@/lib/whatsapp";
 
 export function AgendarButton({
   label = "Agendar meu horário",
@@ -12,13 +13,12 @@ export function AgendarButton({
   size?: "md" | "sm";
   className?: string;
 }) {
-  const { abrir } = useBooking();
   return (
     <BrandShinyButton
       label={label}
       size={size}
       className={className}
-      onClick={(e) => abrir(e.currentTarget)}
+      onClick={() => abrirWhatsApp(mensagens.agendar)}
     />
   );
 }

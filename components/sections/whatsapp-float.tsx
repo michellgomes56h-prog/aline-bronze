@@ -2,12 +2,12 @@
 
 import * as React from "react";
 import { WhatsAppIcon } from "@/components/ui/icons";
-import { useBooking } from "@/components/booking/booking-context";
+import { mensagens } from "@/content/site";
+import { abrirWhatsApp } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 
 /** Aparece depois que a hero sai da tela e some quando o rodapé aparece. */
 export function WhatsAppFloat() {
-  const { abrir } = useBooking();
   const [heroVisivel, setHeroVisivel] = React.useState(true);
   const [rodapeVisivel, setRodapeVisivel] = React.useState(false);
 
@@ -30,7 +30,7 @@ export function WhatsAppFloat() {
   return (
     <button
       type="button"
-      onClick={(e) => abrir(e.currentTarget)}
+      onClick={() => abrirWhatsApp(mensagens.agendar)}
       aria-label="Agendar pelo WhatsApp"
       tabIndex={mostrar ? 0 : -1}
       aria-hidden={!mostrar}
