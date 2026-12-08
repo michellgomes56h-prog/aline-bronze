@@ -84,60 +84,120 @@ export const categoriasServicos: CategoriaServico[] = [
       },
       {
         nome: "Bronze Ouro 24K",
+        imagem: {
+          src: "/imagens/servicos/bronze-ouro-24k.jpg",
+          alt: "Pôster do Bronze Ouro 24K, Aline Bronze",
+          largura: 852,
+          altura: 1280,
+        },
         descricao:
           "Indicado para pele branquinha. Manteiga de cupuaçu e óleo de macadâmia que bronzeiam, nutrem e hidratam. Inclui banho dourado, descoloração e esfoliação.",
         preco: "R$ 120,00 a R$ 160,00",
       },
       {
         nome: "Turbo Carioca Duplo",
+        imagem: {
+          src: "/imagens/servicos/turbo-carioca-duplo.jpg",
+          alt: "Pôster do Turbo Carioca Duplo, Aline Bronze",
+          largura: 852,
+          altura: 1280,
+        },
         descricao:
           "Resultado de duas sessões: bronze no sol e na cabine, com produto corporal, descoloração e esfoliação. Procedimento em pé.",
         preco: "R$ 160,00",
       },
       {
         nome: "Bronze Terapia",
+        imagem: {
+          src: "/imagens/servicos/bronze-terapia.jpg",
+          alt: "Pôster do Bronze Terapia, Aline Bronze",
+          largura: 854,
+          altura: 1280,
+        },
         descricao:
           "Procedimento 100% deitada, com bronze, tecnologia e cuidado. Sem dor e sem tempo de descanso. Na opção Imperial Comfort.",
         preco: "R$ 170,00",
       },
       {
         nome: "Black Neon",
+        imagem: {
+          src: "/imagens/servicos/black-neon.jpg",
+          alt: "Pôster do Black Neon, Aline Bronze",
+          largura: 852,
+          altura: 1280,
+        },
         descricao:
           "Resultado de 3 sessões em apenas 1 dia. Máquina vertical e horizontal, 45 minutos, com finalização Turbo Black.",
         preco: "R$ 200,00",
       },
       {
         nome: "Combo Flash Bronze",
+        imagem: {
+          src: "/imagens/servicos/combo-flash-bronze.jpg",
+          alt: "Pôster do Combo Flash Bronze, Aline Bronze",
+          largura: 1024,
+          altura: 1280,
+        },
         descricao:
           "Biquíni de fita, bronze no sol, spa de banhos deitada, clareamento de áreas, make das alças e intensificação com bronze gelado.",
         preco: "R$ 210,00",
       },
       {
         nome: "Bronze Fênix",
+        imagem: {
+          src: "/imagens/servicos/bronze-fenix.jpg",
+          alt: "Pôster do Bronze Fênix, Aline Bronze",
+          largura: 854,
+          altura: 1280,
+        },
         descricao:
           "O bronze mais potente da região, em 5 a 8 minutos. Cabine mais tecnológica e luxuosa, com sala exclusiva.",
         preco: "R$ 230,00",
       },
       {
         nome: "Bronzeamento a Jato",
+        imagem: {
+          src: "/imagens/servicos/bronzeamento-a-jato.jpg",
+          alt: "Pôster do Bronzeamento a Jato, Aline Bronze",
+          largura: 852,
+          altura: 1280,
+        },
         descricao:
           "Opção ética e saudável, com ingredientes vegetais e sem raios UV. Cor instantânea e aplicação uniforme. Atendimento a domicílio, com taxa de deslocamento a consultar.",
         preco: "R$ 230,00",
       },
       {
         nome: "Combo Bronze Neon",
+        imagem: {
+          src: "/imagens/servicos/combo-bronze-neon.jpg",
+          alt: "Pôster do Combo Bronze Neon, Aline Bronze",
+          largura: 1024,
+          altura: 1280,
+        },
         descricao:
           "Três tipos de bronze em uma sessão: sol, cabine de potência máxima e bronze gelado. Inclui spa de banhos deitada, clareamento de áreas e make das alças.",
         preco: "R$ 240,00",
       },
       {
         nome: "Champanhe",
+        imagem: {
+          src: "/imagens/servicos/champanhe.jpg",
+          alt: "Pôster do Champanhe, Aline Bronze",
+          largura: 852,
+          altura: 1280,
+        },
         descricao:
           "Rodízio completo: cabine em pé, cabine deitada e descoloração premium dos pelos. Resultado imediato, com tom dourado acetinado.",
         preco: "R$ 150,00",
       },
       {
         nome: "Marquinha Gradativa",
+        imagem: {
+          src: "/imagens/servicos/marquinha-gradativa.jpg",
+          alt: "Pôster do Marquinha Gradativa, Aline Bronze",
+          largura: 960,
+          altura: 1280,
+        },
         descricao:
           "Marquinha saudável é gradativa. Cada sessão é uma etapa: desenha, define, pigmenta e intensifica.",
       },
@@ -150,30 +210,60 @@ export const categoriasServicos: CategoriaServico[] = [
     servicos: [
       {
         nome: "Spa Afrodisíaco",
+        imagem: {
+          src: "/imagens/servicos/spa-afrodisiaco.jpg",
+          alt: "Pôster do Spa Afrodisíaco, Aline Bronze",
+          largura: 853,
+          altura: 1280,
+        },
         descricao:
           "8 passos de cuidado completo, com esfoliante afrodisíaco, mousse de canela e banho de espuma. Inclui massagem nos pés e chá gelado.",
         preco: "R$ 110,00",
       },
       {
         nome: "Spa de Capim Limão",
+        imagem: {
+          src: "/imagens/servicos/spa-de-capim-limao.jpg",
+          alt: "Pôster do Spa de Capim Limão, Aline Bronze",
+          largura: 853,
+          altura: 1280,
+        },
         descricao:
           "8 passos de cuidado completo, com esfoliante e mousse de capim limão e banho de espuma. Inclui massagem nos pés e chá gelado.",
         preco: "R$ 130,00",
       },
       {
         nome: "Spa de Morango",
+        imagem: {
+          src: "/imagens/servicos/spa-de-morango.jpg",
+          alt: "Pôster do Spa de Morango, Aline Bronze",
+          largura: 853,
+          altura: 1280,
+        },
         descricao:
           "8 passos com esfoliante e mousse de morango e banho de espuma. 60 minutos de puro relaxamento, deitada em sala aconchegante.",
         preco: "R$ 145,00",
       },
       {
         nome: "Spa de Maracujá",
+        imagem: {
+          src: "/imagens/servicos/spa-de-maracuja.jpg",
+          alt: "Pôster do Spa de Maracujá, Aline Bronze",
+          largura: 853,
+          altura: 1280,
+        },
         descricao:
           "8 passos com esfoliante e mousse de maracujá e banho de espuma. Inclui massagem nos pés e chá gelado.",
         preco: "R$ 170,00",
       },
       {
         nome: "Meu Dia Relax",
+        imagem: {
+          src: "/imagens/servicos/meu-dia-relax.jpg",
+          alt: "Pôster do Meu Dia Relax, Aline Bronze",
+          largura: 960,
+          altura: 1280,
+        },
         descricao:
           "Massagem relaxante e facial, banho de lua, banho de espuma, escalda pés, massagem nos pés e suco especial.",
         preco: "R$ 330,00",
@@ -211,11 +301,23 @@ export const categoriasServicos: CategoriaServico[] = [
     servicos: [
       {
         nome: "Body Splash e Perfumes",
+        imagem: {
+          src: "/imagens/servicos/body-splash-e-perfumes.jpg",
+          alt: "Pôster do Body Splash e Perfumes, Aline Bronze",
+          largura: 720,
+          altura: 1280,
+        },
         descricao:
           "Diversas fragrâncias inspiradas nos importados mais desejados.",
       },
       {
         nome: "Kit Bronze em Casa",
+        imagem: {
+          src: "/imagens/servicos/kit-bronze-em-casa.jpg",
+          alt: "Kit Bronze em Casa: geleia corporal iluminadora, esfoliante, ativador de bronzeado e pós-sol aloe vera, Aline Bronze Cosméticos",
+          largura: 900,
+          altura: 1600,
+        },
         descricao:
           "Geleia iluminadora, esfoliante, ativador de bronzeado e pós-sol. Para bronzear em casa ou na praia.",
       },
