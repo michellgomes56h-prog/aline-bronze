@@ -20,7 +20,7 @@ type GoldCarouselProps = {
   /** Autoplay de 5s — usar só em galerias de foto. */
   autoplay?: boolean;
   /** Quantos slides por vez no desktop (padrão 3). */
-  desktopPorVez?: 2 | 3;
+  desktopPorVez?: 1 | 2 | 3;
   className?: string;
 };
 
@@ -91,7 +91,8 @@ export function GoldCarousel({
     return () => window.clearTimeout(t);
   }, [api, interagiu]);
 
-  const basisDesktop = desktopPorVez === 3 ? "lg:basis-1/3" : "lg:basis-1/2";
+  const basisDesktop =
+    desktopPorVez === 3 ? "lg:basis-1/3" : desktopPorVez === 2 ? "lg:basis-1/2" : "lg:basis-full";
 
   return (
     <Carousel
