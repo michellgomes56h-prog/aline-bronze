@@ -17,6 +17,18 @@ const iconePorCategoria: Record<string, LucideIcon> = {
   sparkles: Sparkles,
 };
 
+/** Valor numérico do primeiro preço ("R$ 120,00 a R$ 160,00" → 120). Sem preço vai para o fim. */
+function valorOrdem(s: Servico): number {
+  const m = s.preco?.match(/\d[\d.]*,\d{2}|\d+/);
+  return m ? parseFloat(m[0].replace(/\./g, "").replace(",", ".")) : Number.POSITIVE_INFINITY;
+}
+
+function porValor(a: Servico, b: Servico) {
+  const x = valorOrdem(a);
+  const y = valorOrdem(b);
+  return x === y ? 0 : x < y ? -1 : 1;
+}
+
 function CartaoServico({ servico, icone }: { servico: Servico; icone: LucideIcon }) {
   const Icone = icone;
   const comPreco = Boolean(servico.preco);
@@ -155,7 +167,7 @@ export function Servicos() {
               ariaLabel={`Serviços de ${cat.titulo}`}
               desktopPorVez={cat.servicos.length < 3 ? 2 : 3}
               className={cat.servicos.length < 3 ? "mx-auto lg:max-w-3xl" : undefined}
-              slides={cat.servicos.map((s) => (
+              slides={[...cat.servicos].sort(porValor).map((s) => (
                 <CartaoServico key={s.nome} servico={s} icone={iconePorCategoria[cat.icone]} />
               ))}
             />
