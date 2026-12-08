@@ -1,7 +1,6 @@
-import Image from "next/image";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading, Script } from "@/components/ui/section-heading";
-import { GoldCarousel } from "@/components/ui/gold-carousel";
+import { RetratoArco } from "@/components/ui/retrato-arco";
 
 const fotosAline = [
   { src: "/imagens/aline-retrato-1.jpg", alt: "Aline de vestido preto, de perfil, ao lado da parede com lábios decorativos" },
@@ -14,25 +13,7 @@ export function Sobre() {
     <section id="sobre" aria-labelledby="titulo-sobre" className="bg-creme py-20 md:py-32">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-2 md:gap-16 md:px-10">
         <Reveal className="w-full">
-          <GoldCarousel
-            ariaLabel="Fotos da Aline"
-            desktopPorVez={1}
-            slides={fotosAline.map((f) => (
-              <div key={f.src} className="flex h-full justify-center px-1">
-                <div className="filete-metalico w-[78%] max-w-[360px] rounded-t-full rounded-b-3xl p-px sombra-quente md:w-full md:max-w-[420px]">
-                  <div className="relative aspect-[4/5] max-h-[55vh] w-full overflow-hidden rounded-t-full rounded-b-[calc(1.5rem-1px)] bg-champanhe md:max-h-[620px]">
-                    <Image
-                      src={f.src}
-                      alt={f.alt}
-                      fill
-                      sizes="(min-width: 768px) 420px, 78vw"
-                      className="object-cover object-[center_top]"
-                    />
-                  </div>
-                </div>
-              </div>
-            ))}
-          />
+          <RetratoArco fotos={fotosAline} />
         </Reveal>
 
         <div className="flex flex-col items-center text-center md:items-start md:text-left">
