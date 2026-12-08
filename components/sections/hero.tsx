@@ -6,7 +6,7 @@ import { empresa } from "@/content/site";
 
 const fotosEntrada = [
   {
-    src: "/imagens/entrada-trofeu-1.jpg",
+    src: "/imagens/entrada-trofeu-1.png",
     alt: "Aline Bronze segurando o troféu Social Bronze, no Congresso Internacional de Bronzeamento",
   },
   {

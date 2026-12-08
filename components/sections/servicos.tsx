@@ -37,13 +37,14 @@ function CartaoServico({ servico, icone }: { servico: Servico; icone: LucideIcon
     <article className="relative flex h-full min-h-[300px] flex-col items-center bg-marmore px-7 pb-8 pt-9 text-center">
       <MarbleTexture opacity={0.07} />
       {servico.imagem ? (
-        <div className="slide-midia relative -mx-7 -mt-9 mb-7 aspect-video w-[calc(100%+3.5rem)] shrink-0 overflow-hidden border-b border-dourado/40">
+        <div className="slide-midia relative -mx-7 -mt-9 mb-7 w-[calc(100%+3.5rem)] shrink-0 overflow-hidden border-b border-dourado/40">
           <Image
             src={servico.imagem.src}
             alt={servico.imagem.alt}
-            fill
+            width={servico.imagem.largura}
+            height={servico.imagem.altura}
             sizes="(min-width: 1024px) 380px, (min-width: 768px) 45vw, 82vw"
-            className="object-cover"
+            className="h-auto w-full"
           />
         </div>
       ) : (
@@ -90,8 +91,8 @@ function FotoCategoria({ imagem }: { imagem: Imagem }) {
       <Image
         src={imagem.src}
         alt={imagem.alt}
-        width={1320}
-        height={1306}
+        width={imagem.largura}
+        height={imagem.altura}
         sizes="(min-width: 768px) 448px, 92vw"
         className="h-auto w-full"
       />

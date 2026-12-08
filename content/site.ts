@@ -49,7 +49,7 @@ export const horarios: Horario[] = [
 /** Ordem de exibição na lista de horários (começa na segunda). */
 export const ordemSemana = [1, 2, 3, 4, 5, 6, 0];
 
-export type Imagem = { src: string; alt: string };
+export type Imagem = { src: string; alt: string; largura: number; altura: number };
 export type Servico = { nome: string; descricao: string; preco?: string; imagem?: Imagem };
 export type CategoriaServico = {
   id: string;
@@ -71,6 +71,8 @@ export const categoriasServicos: CategoriaServico[] = [
     imagem: {
       src: "/imagens/tabela-bronzeamento-natural.jpg",
       alt: "Tabela de bronzeamento natural da Aline Bronze, com valores e descrição de cada tipo de bronze",
+      largura: 1320,
+      altura: 1306,
     },
     observacao: "Taxa de R$ 5,00 no cartão para todos os bronzeamentos.",
     servicos: [
@@ -194,8 +196,10 @@ export const categoriasServicos: CategoriaServico[] = [
           "Massagem relaxante, esfoliação corporal, hidratação corporal, banho de cheiro e escalda-pés.",
         preco: "R$ 240,00",
         imagem: {
-          src: "/imagens/spa-kids.jpg",
+          src: "/imagens/spa-kids.png",
           alt: "Criança sorridente com faixa rosa na cabeça e roupão rosa, no espaço da Aline Bronze",
+          largura: 1122,
+          altura: 1402,
         },
       },
     ],
