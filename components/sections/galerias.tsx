@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import { GoldCarousel } from "@/components/ui/gold-carousel";
-import { PhotoPlaceholder } from "@/components/ui/photo-placeholder";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading, Script } from "@/components/ui/section-heading";
 import { InstagramIcon } from "@/components/ui/icons";
@@ -59,18 +58,6 @@ export function Resultados() {
         <SectionHeading id="titulo-resultados" rotulo="Resultados">
           <Script>Resultados</Script> que falam por si
         </SectionHeading>
-        <div className="mt-10 md:mt-14">
-          <GoldCarousel
-            autoplay
-            ariaLabel="Fotos de resultados"
-            // TROCAR: fotos de resultados enviadas pela Aline
-            slides={Array.from({ length: 6 }, (_, i) => (
-              <Moldura key={i}>
-                <PhotoPlaceholder />
-              </Moldura>
-            ))}
-          />
-        </div>
         <Reveal className="mt-8 flex justify-center">
           <a
             href={empresa.instagram}
