@@ -84,7 +84,7 @@ export const categoriasServicos: CategoriaServico[] = [
         nome: "Bronze Ouro 24K",
         descricao:
           "Indicado para pele branquinha. Manteiga de cupuaçu e óleo de macadâmia que bronzeiam, nutrem e hidratam. Inclui banho dourado, descoloração e esfoliação.",
-        preco: "R$ 120,00",
+        preco: "R$ 120,00 a R$ 160,00",
       },
       {
         nome: "Turbo Carioca Duplo",
