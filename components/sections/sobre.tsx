@@ -31,6 +31,10 @@ export function Sobre() {
               Referência em Porto Velho, ela também forma novas profissionais e atende clientes de toda
               a região.
             </p>
+            <p>
+              Desde 2017, a Aline Bronze é referência em bronzeamento e spa corporal em Porto Velho. Ética,
+              excelência e cuidado em cada experiência.
+            </p>
           </Reveal>
 
           <Reveal delay={0.2}>
