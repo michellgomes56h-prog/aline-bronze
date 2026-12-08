@@ -49,7 +49,7 @@ export const horarios: Horario[] = [
 /** Ordem de exibição na lista de horários (começa na segunda). */
 export const ordemSemana = [1, 2, 3, 4, 5, 6, 0];
 
-export type Servico = { nome: string; descricao: string };
+export type Servico = { nome: string; descricao: string; preco?: string };
 export type CategoriaServico = {
   id: string;
   titulo: string;
@@ -57,7 +57,7 @@ export type CategoriaServico = {
   servicos: Servico[];
 };
 
-// TEXTO SUGERIDO – revisar com a cliente
+/** Catálogo oficial da Aline Bronze (das artes enviadas pela cliente). */
 export const categoriasServicos: CategoriaServico[] = [
   {
     id: "bronzeamento",
@@ -65,63 +65,112 @@ export const categoriasServicos: CategoriaServico[] = [
     icone: "sun",
     servicos: [
       {
-        nome: "Bronzeamento Natural",
+        nome: "Black Neon",
         descricao:
-          "Bronze dourado e uniforme com acompanhamento profissional e cuidado com a sua pele.",
+          "Resultado de 3 sessões em apenas 1 dia. Máquina vertical e horizontal, 45 minutos, com finalização Turbo Black.",
+        preco: "R$ 200,00",
       },
       {
-        // descrição a confirmar com a cliente
-        nome: "Photo Bronze",
+        nome: "Bronze Fênix",
         descricao:
-          "Sessão de bronze com resultado para fotos e ocasiões especiais.",
+          "O bronze mais potente da região, em 5 a 8 minutos. Cabine mais tecnológica e luxuosa, com sala exclusiva.",
+        preco: "R$ 230,00",
       },
       {
-        nome: "Bronzeamento Esfumado",
+        nome: "Bronze Turbo",
         descricao:
-          "Marquinha suave e degradê natural, para um bronze elegante e discreto.",
+          "Carioca duplo: bronze na máquina e bronze no sol, com descoloração e esfoliação incluídas.",
+        preco: "R$ 160,00",
+      },
+      {
+        nome: "Bronze Champanhe",
+        descricao:
+          "Rodízio completo: cabine em pé, cabine deitada e descoloração premium dos pelos. Resultado imediato, com tom dourado acetinado.",
+        preco: "R$ 150,00",
+      },
+      {
+        nome: "Bronzeamento Ouro",
+        descricao:
+          "Indicado para pele branquinha. Manteiga de cupuaçu e óleo de macadâmia que bronzeiam, nutrem e hidratam. 45 min sem descoloração ou 60 min com descoloração premium.",
+        preco: "R$ 120,00 a R$ 160,00",
+      },
+      {
+        nome: "Bronzeamento a Jato",
+        descricao:
+          "Opção ética e saudável, com ingredientes vegetais e sem raios UV. Cor instantânea e aplicação uniforme. Atendimento a domicílio, com taxa de deslocamento a consultar.",
+        preco: "R$ 230,00",
+      },
+      {
+        nome: "Bronze Neon",
+        descricao:
+          "Bronze no sol e na máquina, banho de lua VIP, clareamento de áreas e make das alças.",
+        preco: "R$ 240,00",
+      },
+      {
+        nome: "Flash Bronze",
+        descricao:
+          "Bronze na máquina, banho de lua VIP, clareamento nas áreas e make nas alças.",
+        preco: "R$ 210,00",
+      },
+      {
+        nome: "Bronze Terapia",
+        descricao:
+          "Procedimento 100% deitada, com bronze, tecnologia e cuidado. Sem dor e sem tempo de descanso. Na opção Imperial Comfort.",
+        preco: "R$ 170,00",
+      },
+      {
+        nome: "Marquinha Gradativa",
+        descricao:
+          "Marquinha saudável é gradativa. Cada sessão é uma etapa: desenha, define, pigmenta e intensifica.",
       },
     ],
   },
   {
-    id: "banhos",
-    titulo: "Banhos & Tratamentos",
+    id: "spas",
+    titulo: "Spas",
     icone: "moon",
     servicos: [
       {
-        nome: "Banho de Lua",
+        nome: "Spa Afrodisíaco",
         descricao:
-          "Clareamento dos pelos e pele renovada, com toque dourado e acabamento luminoso.",
+          "8 passos de cuidado completo, com esfoliante afrodisíaco, mousse de canela e banho de espuma. Inclui massagem nos pés e chá gelado.",
+        preco: "R$ 110,00",
       },
       {
-        nome: "Decapagem Corporal",
+        nome: "Spa de Capim Limão",
         descricao:
-          "Esfoliação profunda que remove células mortas e prepara a pele para um bronze por igual.",
+          "8 passos de cuidado completo, com esfoliante e mousse de capim limão e banho de espuma. Inclui massagem nos pés e chá gelado.",
+        preco: "R$ 130,00",
+      },
+      {
+        nome: "Spa de Morango",
+        descricao:
+          "8 passos com esfoliante e mousse de morango e banho de espuma. 60 minutos de puro relaxamento, deitada em sala aconchegante.",
+        preco: "R$ 145,00",
+      },
+      {
+        nome: "Spa de Maracujá",
+        descricao:
+          "8 passos com esfoliante e mousse de maracujá e banho de espuma. Inclui massagem nos pés e chá gelado.",
+        preco: "R$ 170,00",
+      },
+      {
+        nome: "Meu Dia Relax",
+        descricao:
+          "Massagem relaxante e facial, banho de lua, banho de espuma, escalda pés, massagem nos pés e suco especial.",
+        preco: "R$ 330,00",
       },
     ],
   },
   {
-    id: "spa",
-    titulo: "Spa & Bem-estar",
+    id: "produtos",
+    titulo: "Produtos",
     icone: "sparkles",
     servicos: [
       {
-        nome: "Massagem Relaxante",
+        nome: "Body Splash e Perfumes",
         descricao:
-          "Pausa para o corpo e a mente, com toques suaves e aromas que acalmam.",
-      },
-      {
-        nome: "Spa Day",
-        descricao: "Um dia inteiro de cuidados para você se desligar de tudo.",
-      },
-      {
-        nome: "Spa Coreano",
-        descricao:
-          "Ritual inspirado nos spas da Coreia, com esfoliação, hidratação e relaxamento.",
-      },
-      {
-        nome: "Spa Kids",
-        descricao:
-          "Um momento de spa pensado para os pequenos, com carinho e segurança.",
+          "Diversas fragrâncias inspiradas nos importados mais desejados.",
       },
     ],
   },
@@ -191,6 +240,8 @@ export const navLinks = [
 
 export const mensagens = {
   agendar: "Olá, Aline! Vim pelo site e gostaria de agendar um horário.",
+  agendarServico: (servico: string) =>
+    `Olá, Aline! Vim pelo site e gostaria de agendar *${servico}*.`,
   consulta: (servico: string) =>
     `Olá, Aline! Gostaria de saber o valor de *${servico}*.`,
   curso:

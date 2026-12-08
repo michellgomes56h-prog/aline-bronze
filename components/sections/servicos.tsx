@@ -1,19 +1,7 @@
 "use client";
 
 import * as React from "react";
-import {
-  Bath,
-  Camera,
-  Flower2,
-  HandHeart,
-  Heart,
-  Moon,
-  Sparkles,
-  Sun,
-  Sunset,
-  Waves,
-  type LucideIcon,
-} from "lucide-react";
+import { Moon, Sparkles, Sun, type LucideIcon } from "lucide-react";
 import { GoldCarousel } from "@/components/ui/gold-carousel";
 import { MarbleTexture } from "@/components/ui/marble";
 import { SectionHeading, Script } from "@/components/ui/section-heading";
@@ -23,20 +11,15 @@ import { linkWhatsApp } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 import { botaoContorno } from "@/lib/estilos";
 
-const iconePorServico: Record<string, LucideIcon> = {
-  "Bronzeamento Natural": Sun,
-  "Photo Bronze": Camera,
-  "Bronzeamento Esfumado": Sunset,
-  "Banho de Lua": Moon,
-  "Decapagem Corporal": Waves,
-  "Massagem Relaxante": HandHeart,
-  "Spa Day": Flower2,
-  "Spa Coreano": Bath,
-  "Spa Kids": Heart,
+const iconePorCategoria: Record<string, LucideIcon> = {
+  sun: Sun,
+  moon: Moon,
+  sparkles: Sparkles,
 };
 
-function CartaoServico({ servico }: { servico: Servico }) {
-  const Icone = iconePorServico[servico.nome] ?? Sparkles;
+function CartaoServico({ servico, icone }: { servico: Servico; icone: LucideIcon }) {
+  const Icone = icone;
+  const comPreco = Boolean(servico.preco);
   return (
     <article className="relative flex h-full min-h-[300px] flex-col items-center bg-marmore px-7 pb-8 pt-9 text-center">
       <MarbleTexture opacity={0.07} />
@@ -47,17 +30,30 @@ function CartaoServico({ servico }: { servico: Servico }) {
         {servico.nome}
       </h3>
       <span aria-hidden className="filete-metalico relative mt-3 block h-px w-8" />
-      <p className="slide-texto relative mt-4 max-w-[17rem] flex-1 text-[15px] leading-[1.6] text-chocolate-suave">
+      {comPreco && (
+        <p className="relative mt-3 text-[15px] font-semibold tracking-[0.02em] text-dourado-texto">
+          {servico.preco}
+        </p>
+      )}
+      <p className="slide-texto relative mt-3 max-w-[17rem] flex-1 text-[15px] leading-[1.6] text-chocolate-suave">
         {servico.descricao}
       </p>
       <a
-        href={linkWhatsApp(mensagens.consulta(servico.nome))}
+        href={
+          comPreco
+            ? linkWhatsApp(mensagens.agendarServico(servico.nome))
+            : linkWhatsApp(mensagens.consulta(servico.nome))
+        }
         target="_blank"
         rel="noopener noreferrer"
         className={cn(botaoContorno, "relative mt-6")}
-        aria-label={`Consulte valores de ${servico.nome} pelo WhatsApp`}
+        aria-label={
+          comPreco
+            ? `Agendar ${servico.nome} pelo WhatsApp`
+            : `Consulte valores de ${servico.nome} pelo WhatsApp`
+        }
       >
-        Consulte valores
+        {comPreco ? "Agendar" : "Consulte valores"}
       </a>
     </article>
   );
@@ -160,7 +156,7 @@ export function Servicos() {
               desktopPorVez={cat.servicos.length < 3 ? 2 : 3}
               className={cat.servicos.length < 3 ? "mx-auto lg:max-w-3xl" : undefined}
               slides={cat.servicos.map((s) => (
-                <CartaoServico key={s.nome} servico={s} />
+                <CartaoServico key={s.nome} servico={s} icone={iconePorCategoria[cat.icone]} />
               ))}
             />
           </div>
