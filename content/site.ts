@@ -178,6 +178,12 @@ export const categoriasServicos: CategoriaServico[] = [
           "Terapia capilar com revitalização facial: limpeza e hidratação profunda, esfoliação, hidratação e massagem. Inclui escalda pés e massagem nos pés. 1h20 de duração.",
         preco: "R$ 279,00",
       },
+      {
+        nome: "Banho de Lua Kids",
+        descricao:
+          "Esfoliação, hidratação e banho de espuma, com chocolates ou frutas. Todos os produtos são naturais.",
+        preco: "R$ 100,00",
+      },
     ],
   },
   {
