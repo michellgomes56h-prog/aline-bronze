@@ -194,8 +194,8 @@ export const categoriasServicos: CategoriaServico[] = [
           "Esfoliação, hidratação e banho de espuma, com chocolates ou frutas. Todos os produtos são naturais.",
         preco: "R$ 100,00",
         imagem: {
-          src: "/imagens/banho-lua-kids.jpg",
-          alt: "Banho de Lua Kids: bacia de espuma rosa com morangos, marshmallows, chocolates e confeitos",
+          src: "/imagens/banho-lua-kids-crianca.jpg",
+          alt: "Criança sorridente de coroa dourada, sentada no espaço da Aline Bronze, com um banho de espuma rosa com confeitos",
         },
       },
     ],
