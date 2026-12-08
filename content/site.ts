@@ -65,10 +65,40 @@ export const categoriasServicos: CategoriaServico[] = [
     icone: "sun",
     servicos: [
       {
+        nome: "Beijada pelo Sol",
+        descricao:
+          "Mix de parafinas e óleos com fixador, marquinha, descoloração e esfoliação. Procedimento em pé.",
+        preco: "R$ 100,00",
+      },
+      {
+        nome: "Bronze Ouro 24K",
+        descricao:
+          "Indicado para pele branquinha. Manteiga de cupuaçu e óleo de macadâmia que bronzeiam, nutrem e hidratam. Inclui banho dourado, descoloração e esfoliação.",
+        preco: "R$ 120,00",
+      },
+      {
+        nome: "Turbo Carioca Duplo",
+        descricao:
+          "Resultado de duas sessões: bronze no sol e na cabine, com produto corporal, descoloração e esfoliação. Procedimento em pé.",
+        preco: "R$ 160,00",
+      },
+      {
+        nome: "Bronze Terapia",
+        descricao:
+          "Procedimento 100% deitada, com bronze, tecnologia e cuidado. Sem dor e sem tempo de descanso. Na opção Imperial Comfort.",
+        preco: "R$ 170,00",
+      },
+      {
         nome: "Black Neon",
         descricao:
           "Resultado de 3 sessões em apenas 1 dia. Máquina vertical e horizontal, 45 minutos, com finalização Turbo Black.",
         preco: "R$ 200,00",
+      },
+      {
+        nome: "Combo Flash Bronze",
+        descricao:
+          "Biquíni de fita, bronze no sol, spa de banhos deitada, clareamento de áreas, make das alças e intensificação com bronze gelado.",
+        preco: "R$ 210,00",
       },
       {
         nome: "Bronze Fênix",
@@ -77,46 +107,22 @@ export const categoriasServicos: CategoriaServico[] = [
         preco: "R$ 230,00",
       },
       {
-        nome: "Bronze Turbo",
-        descricao:
-          "Carioca duplo: bronze na máquina e bronze no sol, com descoloração e esfoliação incluídas.",
-        preco: "R$ 160,00",
-      },
-      {
-        nome: "Bronze Champanhe",
-        descricao:
-          "Rodízio completo: cabine em pé, cabine deitada e descoloração premium dos pelos. Resultado imediato, com tom dourado acetinado.",
-        preco: "R$ 150,00",
-      },
-      {
-        nome: "Bronzeamento Ouro",
-        descricao:
-          "Indicado para pele branquinha. Manteiga de cupuaçu e óleo de macadâmia que bronzeiam, nutrem e hidratam. 45 min sem descoloração ou 60 min com descoloração premium.",
-        preco: "R$ 120,00 a R$ 160,00",
-      },
-      {
         nome: "Bronzeamento a Jato",
         descricao:
           "Opção ética e saudável, com ingredientes vegetais e sem raios UV. Cor instantânea e aplicação uniforme. Atendimento a domicílio, com taxa de deslocamento a consultar.",
         preco: "R$ 230,00",
       },
       {
-        nome: "Bronze Neon",
+        nome: "Combo Bronze Neon",
         descricao:
-          "Bronze no sol e na máquina, banho de lua VIP, clareamento de áreas e make das alças.",
+          "Três tipos de bronze em uma sessão: sol, cabine de potência máxima e bronze gelado. Inclui spa de banhos deitada, clareamento de áreas e make das alças.",
         preco: "R$ 240,00",
       },
       {
-        nome: "Flash Bronze",
+        nome: "Champanhe",
         descricao:
-          "Bronze na máquina, banho de lua VIP, clareamento nas áreas e make nas alças.",
-        preco: "R$ 210,00",
-      },
-      {
-        nome: "Bronze Terapia",
-        descricao:
-          "Procedimento 100% deitada, com bronze, tecnologia e cuidado. Sem dor e sem tempo de descanso. Na opção Imperial Comfort.",
-        preco: "R$ 170,00",
+          "Rodízio completo: cabine em pé, cabine deitada e descoloração premium dos pelos. Resultado imediato, com tom dourado acetinado.",
+        preco: "R$ 150,00",
       },
       {
         nome: "Marquinha Gradativa",
@@ -160,6 +166,18 @@ export const categoriasServicos: CategoriaServico[] = [
           "Massagem relaxante e facial, banho de lua, banho de espuma, escalda pés, massagem nos pés e suco especial.",
         preco: "R$ 330,00",
       },
+      {
+        nome: "Protocolo Desestressa & Desembaraça",
+        descricao:
+          "Terapia capilar com limpeza e hidratação profunda dos fios, massagem capilar, facial, ombro e pescoço. Inclui escalda pés e massagem nos pés. 1h de duração.",
+        preco: "R$ 179,00",
+      },
+      {
+        nome: "Protocolo Me Mimei",
+        descricao:
+          "Terapia capilar com revitalização facial: limpeza e hidratação profunda, esfoliação, hidratação e massagem. Inclui escalda pés e massagem nos pés. 1h20 de duração.",
+        preco: "R$ 279,00",
+      },
     ],
   },
   {
@@ -171,6 +189,11 @@ export const categoriasServicos: CategoriaServico[] = [
         nome: "Body Splash e Perfumes",
         descricao:
           "Diversas fragrâncias inspiradas nos importados mais desejados.",
+      },
+      {
+        nome: "Kit Bronze em Casa",
+        descricao:
+          "Geleia iluminadora, esfoliante, ativador de bronzeado e pós-sol. Para bronzear em casa ou na praia.",
       },
     ],
   },
