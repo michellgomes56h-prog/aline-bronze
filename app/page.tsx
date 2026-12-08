@@ -3,6 +3,7 @@ import { Hero } from "@/components/sections/hero";
 import { Autoridade } from "@/components/sections/autoridade";
 import { Sobre } from "@/components/sections/sobre";
 import { Servicos } from "@/components/sections/servicos";
+import { SessoesAvulsas } from "@/components/sections/sessoes-avulsas";
 import { Cuidado } from "@/components/sections/cuidado";
 import { Espaco, Resultados } from "@/components/sections/galerias";
 import { Curso } from "@/components/sections/curso";
@@ -23,6 +24,7 @@ export default function Home() {
           <Sobre />
         </ScrollFocus>
         <Servicos />
+        <SessoesAvulsas />
         <Cuidado />
         <Espaco />
         <Resultados />

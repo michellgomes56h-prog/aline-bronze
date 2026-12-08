@@ -8,16 +8,13 @@ import { SectionHeading, Script } from "@/components/ui/section-heading";
 import { InstagramIcon } from "@/components/ui/icons";
 import { empresa, espaco } from "@/content/site";
 
-function Slide({ children, legenda }: { children: React.ReactNode; legenda: string }) {
+function Moldura({ children }: { children: React.ReactNode }) {
   return (
-    <figure className="flex h-full flex-col bg-marmore">
+    <div className="flex h-full flex-col bg-marmore">
       <div className="slide-midia relative aspect-[4/5] max-h-[55vh] w-full overflow-hidden md:max-h-[520px]">
         {children}
       </div>
-      <figcaption className="slide-texto px-4 py-3.5 text-center text-[13px] leading-snug text-chocolate-suave">
-        {legenda}
-      </figcaption>
-    </figure>
+    </div>
   );
 }
 
@@ -37,21 +34,16 @@ export function Espaco() {
           <GoldCarousel
             autoplay
             ariaLabel="Fotos do espaço"
-            slides={espaco.map((f) => (
-              <Slide key={f.legenda} legenda={f.legenda}>
-                {f.src ? (
-                  <Image
-                    src={f.src}
-                    alt={f.alt}
-                    fill
-                    sizes="(min-width: 1024px) 360px, (min-width: 768px) 45vw, 82vw"
-                    className="object-cover object-[center_35%]"
-                  />
-                ) : (
-                  // TROCAR: foto do espaço (ver content/site.ts)
-                  <PhotoPlaceholder />
-                )}
-              </Slide>
+            slides={espaco.filter((f) => f.src).map((f) => (
+              <Moldura key={f.src}>
+                <Image
+                  src={f.src as string}
+                  alt={f.alt}
+                  fill
+                  sizes="(min-width: 1024px) 360px, (min-width: 768px) 45vw, 82vw"
+                  className="object-cover object-[center_35%]"
+                />
+              </Moldura>
             ))}
           />
         </div>
@@ -73,9 +65,9 @@ export function Resultados() {
             ariaLabel="Fotos de resultados"
             // TROCAR: fotos de resultados enviadas pela Aline
             slides={Array.from({ length: 6 }, (_, i) => (
-              <Slide key={i} legenda="Resultado · em breve">
+              <Moldura key={i}>
                 <PhotoPlaceholder />
-              </Slide>
+              </Moldura>
             ))}
           />
         </div>

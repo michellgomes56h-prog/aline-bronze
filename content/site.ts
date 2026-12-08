@@ -242,20 +242,18 @@ export const cuidadoIncluso = {
   bastidoresFecho: "e o meu tempo",
 } as const;
 
+/** Fotos do espaço (só as fotos enviadas pela Aline aparecem no site). */
 export const espaco = [
   {
     src: "/imagens/espaco-recepcao-fenix-hd.jpg",
     alt: "Recepção da Aline Bronze com poltrona creme, coluna dourada com a logo e a parede da Cabine Fênix",
     legenda: "Recepção · Cabine Fênix – Bronzeamento Premium",
   },
-  // TROCAR: foto da sala de bronzeamento
-  { src: null, alt: "", legenda: "Sala de bronzeamento" },
-  // TROCAR: foto da área de banhos
-  { src: null, alt: "", legenda: "Área de banhos" },
-  // TROCAR: foto da sala de spa
-  { src: null, alt: "", legenda: "Sala de spa" },
-  // TROCAR: foto de detalhes do espaço
-  { src: null, alt: "", legenda: "Detalhes do espaço" },
+  {
+    src: "/imagens/espaco-recepcao-cliente.jpg",
+    alt: "Cliente na recepção da Aline Bronze, ao lado da coluna com a logo e da parede da Cabine Fênix",
+    legenda: "Recepção · Cabine Fênix",
+  },
 ] as const;
 
 export const navLinks = [
@@ -267,7 +265,23 @@ export const navLinks = [
   { label: "Contato", href: "#contato" },
 ] as const;
 
+export type SessaoAvulsa = { nome: string; preco: string };
+
+/** Sessões avulsas (valor único), na ordem da tabela da cliente. */
+export const sessoesAvulsas: SessaoAvulsa[] = [
+  { nome: "Massagem Relaxante", preco: "R$ 160,00" },
+  { nome: "Quiropraxia – Ajustes Clínicos", preco: "R$ 250,00" },
+  { nome: "Liberação Miofascial", preco: "R$ 169,00" },
+  { nome: "Ventosaterapia", preco: "R$ 150,00" },
+  { nome: "Drenagem Linfática", preco: "R$ 150,00" },
+  { nome: "Massagem Craniocervical", preco: "R$ 180,00" },
+  { nome: "Combo de Técnicas", preco: "R$ 215,00" },
+  { nome: "Escalda Pés e Reflexologia Podal", preco: "R$ 139,00" },
+];
+
 export const mensagens = {
+  avulsa: (sessao: string, preco: string) =>
+    `Olá, Aline! Vim pelo site e gostaria de agendar a sessão avulsa *${sessao}* (${preco}).`,
   agendar: "Olá, Aline! Vim pelo site e gostaria de agendar um horário.",
   agendarServico: (servico: string) =>
     `Olá, Aline! Vim pelo site e gostaria de agendar *${servico}*.`,
