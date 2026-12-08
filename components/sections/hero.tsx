@@ -1,7 +1,19 @@
 import Image from "next/image";
 import { AgendarButton } from "@/components/booking/agendar-button";
+import { FundoFotos } from "@/components/ui/fundo-fotos";
 import { MarbleTexture } from "@/components/ui/marble";
 import { empresa } from "@/content/site";
+
+const fotosEntrada = [
+  {
+    src: "/imagens/entrada-trofeu-1.jpg",
+    alt: "Aline Bronze segurando o troféu Social Bronze, no Congresso Internacional de Bronzeamento",
+  },
+  {
+    src: "/imagens/entrada-trofeu-2.jpg",
+    alt: "Troféu Social Bronze, Congresso Internacional de Bronzeamento, Rio de Janeiro 2026",
+  },
+];
 
 export function Hero() {
   return (
@@ -10,6 +22,8 @@ export function Hero() {
       aria-labelledby="titulo-hero"
       className="relative flex h-[100svh] min-h-[560px] items-center justify-center overflow-hidden bg-creme px-6"
     >
+      <FundoFotos fotos={fotosEntrada} />
+      <div aria-hidden className="absolute inset-0 bg-creme/75" />
       <MarbleTexture opacity={0.06} />
       <div
         aria-hidden
