@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SectionHeading, Script } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/ui/reveal";
 import { MarbleTexture } from "@/components/ui/marble";
@@ -17,8 +18,18 @@ export function SessoesAvulsas() {
           Sessões <Script>avulsas</Script>
         </SectionHeading>
 
-        <Reveal delay={0.1}>
-          <ul className="mt-12 flex flex-col gap-3">
+        <Reveal delay={0.1} className="mt-12 flex flex-col gap-8">
+          <figure className="mx-auto w-full max-w-md overflow-hidden rounded-2xl border border-dourado/40 shadow-[0_20px_50px_-20px_rgba(59,36,24,0.25)]">
+            <Image
+              src="/imagens/tabela-sessoes-avulsas.jpg"
+              alt="Tabela de sessões avulsas da Aline Bronze, com valores de massagem relaxante, quiropraxia, liberação miofascial, ventosaterapia, drenagem linfática, massagem craniocervical, combo de técnicas e escalda pés com reflexologia podal"
+              width={1054}
+              height={1480}
+              sizes="(min-width: 768px) 448px, 92vw"
+              className="h-auto w-full"
+            />
+          </figure>
+          <ul className="flex flex-col gap-3">
             {sessoesAvulsas.map((sessao) => (
               <li key={sessao.nome}>
                 <a
