@@ -1,12 +1,13 @@
 "use client";
 
 import * as React from "react";
+import Image from "next/image";
 import { Moon, Sparkles, Sun, type LucideIcon } from "lucide-react";
 import { GoldCarousel } from "@/components/ui/gold-carousel";
 import { MarbleTexture } from "@/components/ui/marble";
 import { SectionHeading, Script } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/ui/reveal";
-import { categoriasServicos, mensagens, type Servico } from "@/content/site";
+import { categoriasServicos, mensagens, type Imagem, type Servico } from "@/content/site";
 import { linkWhatsApp } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 import { botaoContorno } from "@/lib/estilos";
@@ -35,9 +36,21 @@ function CartaoServico({ servico, icone }: { servico: Servico; icone: LucideIcon
   return (
     <article className="relative flex h-full min-h-[300px] flex-col items-center bg-marmore px-7 pb-8 pt-9 text-center">
       <MarbleTexture opacity={0.07} />
-      <span className="slide-midia relative flex size-12 items-center justify-center rounded-full border border-dourado/50">
-        <Icone className="size-5 text-dourado-escuro" strokeWidth={1.3} aria-hidden />
-      </span>
+      {servico.imagem ? (
+        <div className="slide-midia relative -mx-7 -mt-9 mb-7 aspect-video w-[calc(100%+3.5rem)] shrink-0 overflow-hidden border-b border-dourado/40">
+          <Image
+            src={servico.imagem.src}
+            alt={servico.imagem.alt}
+            fill
+            sizes="(min-width: 1024px) 380px, (min-width: 768px) 45vw, 82vw"
+            className="object-cover"
+          />
+        </div>
+      ) : (
+        <span className="slide-midia relative flex size-12 items-center justify-center rounded-full border border-dourado/50">
+          <Icone className="size-5 text-dourado-escuro" strokeWidth={1.3} aria-hidden />
+        </span>
+      )}
       <h3 className="relative mt-5 font-serif text-[1.375rem] font-medium leading-tight text-chocolate">
         {servico.nome}
       </h3>
@@ -68,6 +81,21 @@ function CartaoServico({ servico, icone }: { servico: Servico; icone: LucideIcon
         {comPreco ? "Agendar" : "Consulte valores"}
       </a>
     </article>
+  );
+}
+
+function FotoCategoria({ imagem }: { imagem: Imagem }) {
+  return (
+    <figure className="mx-auto mb-10 w-full max-w-md overflow-hidden rounded-2xl border border-dourado/40 shadow-[0_20px_50px_-20px_rgba(59,36,24,0.25)] md:mb-12">
+      <Image
+        src={imagem.src}
+        alt={imagem.alt}
+        width={1320}
+        height={1306}
+        sizes="(min-width: 768px) 448px, 92vw"
+        className="h-auto w-full"
+      />
+    </figure>
   );
 }
 
@@ -163,6 +191,7 @@ export function Servicos() {
           className="mt-8 md:mt-12"
         >
           <div key={cat.id} className="animate-in fade-in-0 duration-500 motion-reduce:animate-none">
+            {cat.imagem && <FotoCategoria imagem={cat.imagem} />}
             <GoldCarousel
               ariaLabel={`Serviços de ${cat.titulo}`}
               desktopPorVez={cat.servicos.length < 3 ? 2 : 3}
@@ -171,6 +200,11 @@ export function Servicos() {
                 <CartaoServico key={s.nome} servico={s} icone={iconePorCategoria[cat.icone]} />
               ))}
             />
+            {cat.observacao && (
+              <p className="mx-auto mt-8 max-w-xl text-center text-[14px] leading-relaxed text-chocolate-suave">
+                {cat.observacao}
+              </p>
+            )}
           </div>
         </div>
       </div>

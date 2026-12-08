@@ -49,11 +49,16 @@ export const horarios: Horario[] = [
 /** Ordem de exibição na lista de horários (começa na segunda). */
 export const ordemSemana = [1, 2, 3, 4, 5, 6, 0];
 
-export type Servico = { nome: string; descricao: string; preco?: string };
+export type Imagem = { src: string; alt: string };
+export type Servico = { nome: string; descricao: string; preco?: string; imagem?: Imagem };
 export type CategoriaServico = {
   id: string;
   titulo: string;
   icone: "sun" | "moon" | "sparkles";
+  /** Tabela/foto mostrada acima dos cards da categoria. */
+  imagem?: Imagem;
+  /** Observação mostrada abaixo dos cards da categoria. */
+  observacao?: string;
   servicos: Servico[];
 };
 
@@ -63,6 +68,11 @@ export const categoriasServicos: CategoriaServico[] = [
     id: "bronzeamento",
     titulo: "Bronzeamento",
     icone: "sun",
+    imagem: {
+      src: "/imagens/tabela-bronzeamento-natural.jpg",
+      alt: "Tabela de bronzeamento natural da Aline Bronze, com valores e descrição de cada tipo de bronze",
+    },
+    observacao: "Taxa de R$ 5,00 no cartão para todos os bronzeamentos.",
     servicos: [
       {
         nome: "Beijada pelo Sol",
@@ -183,6 +193,10 @@ export const categoriasServicos: CategoriaServico[] = [
         descricao:
           "Esfoliação, hidratação e banho de espuma, com chocolates ou frutas. Todos os produtos são naturais.",
         preco: "R$ 100,00",
+        imagem: {
+          src: "/imagens/banho-lua-kids.jpg",
+          alt: "Banho de Lua Kids: bacia de espuma rosa com morangos, marshmallows, chocolates e confeitos",
+        },
       },
     ],
   },
