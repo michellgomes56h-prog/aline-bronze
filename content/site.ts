@@ -189,13 +189,13 @@ export const categoriasServicos: CategoriaServico[] = [
         preco: "R$ 279,00",
       },
       {
-        nome: "Banho de Lua Kids",
+        nome: "Spa Kids",
         descricao:
-          "Esfoliação, hidratação e banho de espuma, com chocolates ou frutas. Todos os produtos são naturais.",
-        preco: "R$ 100,00",
+          "Massagem relaxante, esfoliação corporal, hidratação corporal, banho de cheiro e escalda-pés.",
+        preco: "R$ 240,00",
         imagem: {
-          src: "/imagens/banho-lua-kids-crianca.jpg",
-          alt: "Criança sorridente de coroa dourada, sentada no espaço da Aline Bronze, com um banho de espuma rosa com confeitos",
+          src: "/imagens/spa-kids.jpg",
+          alt: "Criança sorridente com faixa rosa na cabeça e roupão rosa, no espaço da Aline Bronze",
         },
       },
     ],
