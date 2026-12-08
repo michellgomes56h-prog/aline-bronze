@@ -254,6 +254,11 @@ export const espaco = [
     alt: "Cliente na recepção da Aline Bronze, ao lado da coluna com a logo e da parede da Cabine Fênix",
     legenda: "Recepção · Cabine Fênix",
   },
+  {
+    src: "/imagens/espaco-sala-montagem.jpg",
+    alt: "Sala de montagem da Aline Bronze, com espelho iluminado, cama de atendimento e iluminação dourada",
+    legenda: "Sala de montagem",
+  },
 ] as const;
 
 export const navLinks = [
