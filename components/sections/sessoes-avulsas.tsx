@@ -15,7 +15,7 @@ export function SessoesAvulsas() {
       <MarbleTexture opacity={0.06} />
       <div className="relative mx-auto max-w-3xl px-6 md:px-10">
         <SectionHeading id="titulo-avulsas" rotulo="Valores">
-          Sessões <Script>avulsas</Script>
+          Massagens <Script>relaxantes</Script>
         </SectionHeading>
 
         <Reveal delay={0.1} className="mt-12 flex flex-col gap-8">
