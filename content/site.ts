@@ -269,16 +269,16 @@ export const categoriasServicos: CategoriaServico[] = [
         preco: "R$ 330,00",
       },
       {
-        nome: "Protocolo Desestressa & Desembaraça",
+        nome: "Protocolos Spa Coreano",
         descricao:
-          "Terapia capilar com limpeza e hidratação profunda dos fios, massagem capilar, facial, ombro e pescoço. Inclui escalda pés e massagem nos pés. 1h de duração.",
-        preco: "R$ 179,00",
-      },
-      {
-        nome: "Protocolo Me Mimei",
-        descricao:
-          "Terapia capilar com revitalização facial: limpeza e hidratação profunda, esfoliação, hidratação e massagem. Inclui escalda pés e massagem nos pés. 1h20 de duração.",
-        preco: "R$ 279,00",
+          "Head spa com terapia capilar, massagem capilar, facial, ombro e pescoço. Inclui escalda pés e massagem nos pés. Protocolo Desestressa & Desembaraça (1h) e Protocolo Me Mimei (1h20).",
+        preco: "R$ 179,00 a R$ 279,00",
+        imagem: {
+          src: "/imagens/servicos/protocolos-spa-coreano.jpg",
+          alt: "Pôster dos protocolos Spa Coreano: Me Mimei por R$ 279,00 e Desestressa & Desembaraça por R$ 179,00, Aline Bronze",
+          largura: 1122,
+          altura: 1402,
+        },
       },
       {
         nome: "Spa Kids",
