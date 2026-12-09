@@ -379,6 +379,16 @@ export const espaco = [
     alt: "Sala de montagem da Aline Bronze, com espelho iluminado, cama de atendimento e iluminação dourada",
     legenda: "Sala de montagem",
   },
+  {
+    src: "/imagens/espaco-bem-vinda.jpg",
+    alt: "Espelho oval com a frase \"Bem-vinda ao seu momento de autocuidado\" e o logo Aline Bronze, com vasos de rosas vermelhas",
+    legenda: "Recepção · Bem-vinda",
+  },
+  {
+    src: "/imagens/espaco-logo-banco.jpg",
+    alt: "Logo Aline Bronze dourado na parede, com lustre e banco dourado na recepção",
+    legenda: "Recepção · Logo",
+  },
 ] as const;
 
 export const navLinks = [
