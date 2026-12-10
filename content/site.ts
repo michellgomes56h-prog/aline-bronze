@@ -389,6 +389,21 @@ export const espaco = [
     alt: "Logo Aline Bronze dourado na parede, com lustre e banco dourado na recepção",
     legenda: "Recepção · Logo",
   },
+  {
+    src: "/imagens/espaco-loja-manequim.jpg",
+    alt: "Loja da Aline Bronze com arara dourada de moda praia, manequim de biquíni verde e lustre dourado",
+    legenda: "Lojinha · Moda praia",
+  },
+  {
+    src: "/imagens/espaco-lojinha.jpg",
+    alt: "Lojinha da Aline Bronze com araras de roupas coloridas, bolsas de palha, chapéu e prateleiras de produtos corporais",
+    legenda: "Lojinha · Moda e acessórios",
+  },
+  {
+    src: "/imagens/espaco-salao-prateleiras.jpg",
+    alt: "Salão da Aline Bronze com prateleiras de produtos corporais, poltrona creme, tapete felpudo e vitrine de bonés e chinelos",
+    legenda: "Lojinha · Produtos e cuidados",
+  },
 ] as const;
 
 export const navLinks = [
