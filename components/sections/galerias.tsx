@@ -5,7 +5,7 @@ import { GoldCarousel } from "@/components/ui/gold-carousel";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading, Script } from "@/components/ui/section-heading";
 import { InstagramIcon } from "@/components/ui/icons";
-import { cosmeticos, empresa, espaco } from "@/content/site";
+import { cosmeticos, empresa, espaco, espacoDestaque } from "@/content/site";
 
 function Moldura({ children }: { children: React.ReactNode }) {
   return (
@@ -42,6 +42,18 @@ export function Espaco() {
                   sizes="(min-width: 1024px) 360px, (min-width: 768px) 45vw, 82vw"
                   className="object-cover object-[center_35%]"
                 />
+                {"destaque" in f && f.destaque ? (
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-chocolate via-chocolate/85 to-transparent px-5 pb-5 pt-20 text-creme">
+                    <p className="font-serif text-[15px] font-semibold tracking-wide text-dourado-claro md:text-base">
+                      {espacoDestaque.titulo}
+                    </p>
+                    {espacoDestaque.linhas.map((linha) => (
+                      <p key={linha} className="mt-2 text-[12px] leading-snug md:text-[13px]">
+                        {linha}
+                      </p>
+                    ))}
+                  </div>
+                ) : null}
               </Moldura>
             ))}
           />

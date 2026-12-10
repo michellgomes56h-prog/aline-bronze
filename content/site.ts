@@ -393,6 +393,7 @@ export const espaco = [
     src: "/imagens/espaco-loja-manequim.jpg",
     alt: "Loja da Aline Bronze com arara dourada de moda praia, manequim de biquíni verde e lustre dourado",
     legenda: "Lojinha · Moda praia",
+    destaque: true,
   },
   {
     src: "/imagens/espaco-corredor-spa-fototerapia.jpg",
@@ -403,6 +404,7 @@ export const espaco = [
     src: "/imagens/espaco-lojinha.jpg",
     alt: "Lojinha da Aline Bronze com araras de roupas coloridas, bolsas de palha, chapéu e prateleiras de produtos corporais",
     legenda: "Lojinha · Moda e acessórios",
+    destaque: true,
   },
   {
     src: "/imagens/espaco-salao-prateleiras.jpg",
@@ -454,6 +456,16 @@ export const cosmeticos = [
     legenda: "GlowSkin · Love Spell",
   },
 ] as const;
+
+/** Texto de apresentação da lojinha, mostrado sobre as fotos marcadas com `destaque`. */
+export const espacoDestaque = {
+  titulo: "ALINE BRONZE | Beleza & Lifestyle",
+  linhas: [
+    "Muito mais que um espaço de beleza!",
+    "Aqui você encontra moda praia, lingerie, baby dolls, moda fitness, óculos, acessórios e produtos corporais.",
+    "Seu cantinho de beleza, autocuidado e estilo em um só lugar!",
+  ],
+} as const;
 
 export const navLinks = [
   { label: "Sobre", href: "#sobre" },
