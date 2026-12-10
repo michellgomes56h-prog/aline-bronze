@@ -283,8 +283,8 @@ export const categoriasServicos: CategoriaServico[] = [
       {
         nome: "Spa Kids",
         descricao:
-          "Massagem relaxante, esfoliação corporal, hidratação corporal, banho de cheiro e escalda-pés.",
-        preco: "R$ 240,00",
+          "Uma experiência especial de cuidado para sua criança: hidratação corporal, esfoliação, banho de espuma, massagem nos pés nas nuvens e bandeja personalizada com produtos naturais, preparada especialmente para sua criança.",
+        preco: "R$ 100,00",
         imagem: {
           src: "/imagens/servicos/spa-kids-poster.jpg",
           alt: "Pôster do Spa Kids, Aline Bronze",
