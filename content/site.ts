@@ -395,6 +395,11 @@ export const espaco = [
     legenda: "Lojinha · Moda praia",
   },
   {
+    src: "/imagens/espaco-corredor-spa-fototerapia.jpg",
+    alt: "Corredor da Aline Bronze com portas de Spa e Fototerapia, arandela dourada e vasos de flores decorativos",
+    legenda: "Corredor · Spa e Fototerapia",
+  },
+  {
     src: "/imagens/espaco-lojinha.jpg",
     alt: "Lojinha da Aline Bronze com araras de roupas coloridas, bolsas de palha, chapéu e prateleiras de produtos corporais",
     legenda: "Lojinha · Moda e acessórios",
@@ -403,6 +408,50 @@ export const espaco = [
     src: "/imagens/espaco-salao-prateleiras.jpg",
     alt: "Salão da Aline Bronze com prateleiras de produtos corporais, poltrona creme, tapete felpudo e vitrine de bonés e chinelos",
     legenda: "Lojinha · Produtos e cuidados",
+  },
+] as const;
+
+/** Fotos da linha Aline Bronze Cosméticos (originais, sem recompressão). */
+export const cosmeticos = [
+  {
+    src: "/imagens/cosmeticos-sabonete-liquido.jpg",
+    alt: "Sabonete líquido Aline Bronze Cosméticos, 250 ml, em banho de chuveiro",
+    legenda: "Sabonete líquido · 250 ml",
+  },
+  {
+    src: "/imagens/cosmeticos-home-spray.jpg",
+    alt: "Home Spray Aline Bronze Cosméticos, 200 ml, em frente à logo dourada",
+    legenda: "Home Spray · 200 ml",
+  },
+  {
+    src: "/imagens/cosmeticos-perfume-capilar.jpg",
+    alt: "Perfume capilar Aline Bronze Cosméticos, 70 ml, brilho e maciez com perfume duradouro",
+    legenda: "Perfume capilar · 70 ml",
+  },
+  {
+    src: "/imagens/cosmeticos-body-splash.jpg",
+    alt: "Body Splash Aline Bronze Cosméticos, 120 ml, dermatologicamente testado",
+    legenda: "Body Splash · 120 ml",
+  },
+  {
+    src: "/imagens/cosmeticos-glowskin-maracuja.jpg",
+    alt: "Linha GlowSkin aroma maracujá: body splash, óleo, hidratante e sabonete líquido corporal",
+    legenda: "GlowSkin · Maracujá",
+  },
+  {
+    src: "/imagens/cosmeticos-creme-corporal.jpg",
+    alt: "Creme corporal Aline Bronze Cosméticos sendo aplicado, com a marca no pote",
+    legenda: "Creme corporal",
+  },
+  {
+    src: "/imagens/cosmeticos-glowskin-morango.jpg",
+    alt: "Linha GlowSkin aroma morango: body splash, óleo, hidratante e sabonete líquido corporal",
+    legenda: "GlowSkin · Morango",
+  },
+  {
+    src: "/imagens/cosmeticos-glowskin-love-spell.jpg",
+    alt: "Linha GlowSkin aroma Love Spell: body splash, óleo, hidratante e sabonete líquido corporal",
+    legenda: "GlowSkin · Love Spell",
   },
 ] as const;
 

@@ -5,7 +5,7 @@ import { Sobre } from "@/components/sections/sobre";
 import { Servicos } from "@/components/sections/servicos";
 import { SessoesAvulsas } from "@/components/sections/sessoes-avulsas";
 import { Cuidado } from "@/components/sections/cuidado";
-import { Espaco, Resultados } from "@/components/sections/galerias";
+import { Cosmeticos, Espaco, Resultados } from "@/components/sections/galerias";
 import { Curso } from "@/components/sections/curso";
 import { Horarios } from "@/components/sections/horarios";
 import { OndeEstamos } from "@/components/sections/onde-estamos";
@@ -27,6 +27,7 @@ export default function Home() {
         <SessoesAvulsas />
         <Cuidado />
         <Espaco />
+        <Cosmeticos />
         <Resultados />
         <Curso />
         <Horarios />

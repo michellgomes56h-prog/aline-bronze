@@ -25,8 +25,8 @@ export function Curso() {
           <div className="filete-metalico rounded-t-full rounded-b-3xl p-px">
             <div className="relative aspect-[4/5] max-h-[45vh] w-full overflow-hidden rounded-t-full rounded-b-[calc(1.5rem-1px)] bg-champanhe md:max-h-[520px]">
               <Image
-                src="/imagens/aline-camisa-branca.jpg"
-                alt="Aline, de camisa branca, sorrindo e apontando para cima"
+                src="/imagens/aline-curso-bronzeamento.jpg"
+                alt="Aline, de blusa marrom e calça preta, em frente a uma porta de vidro com plantas, Curso de Bronzeamento"
                 fill
                 sizes="(min-width: 768px) 380px, 64vw"
                 className="object-cover object-[45%_top]"
