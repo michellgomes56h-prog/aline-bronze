@@ -487,6 +487,13 @@ export const navLinks = [
   { label: "Contato", href: "#contato" },
 ] as const;
 
+/**
+ * Trabalhos realizados (portfólio), sem preço.
+ * Para incluir uma foto depois, troque `imagem: null` por `{ src, alt, largura, altura }`.
+ */
+export type Trabalho = { nome: string; descricao?: string; imagem: Imagem | null };
+export const trabalhos: Trabalho[] = [{ nome: "Spa Gestante", imagem: null }];
+
 export type SessaoAvulsa = { nome: string; preco: string };
 
 /** Sessões avulsas (valor único), na ordem da tabela da cliente. */

@@ -5,7 +5,37 @@ import { GoldCarousel } from "@/components/ui/gold-carousel";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading, Script } from "@/components/ui/section-heading";
 import { InstagramIcon } from "@/components/ui/icons";
-import { cosmeticos, empresa, espaco, espacoDestaque } from "@/content/site";
+import { cosmeticos, empresa, espaco, espacoDestaque, trabalhos, type Trabalho } from "@/content/site";
+
+function TrabalhoCard({ nome, descricao, imagem }: Trabalho) {
+  return (
+    <article className="flex w-full max-w-[320px] flex-col items-center bg-marmore text-center">
+      <div className="relative w-full border-b border-dourado/40">
+        {imagem ? (
+          <Image
+            src={imagem.src}
+            alt={imagem.alt}
+            width={imagem.largura}
+            height={imagem.altura}
+            sizes="(min-width: 768px) 320px, 82vw"
+            className="h-auto w-full"
+          />
+        ) : (
+          <div className="flex aspect-[4/5] w-full items-center justify-center bg-champanhe">
+            <span className="text-[13px] uppercase tracking-[0.2em] text-chocolate-suave">Foto em breve</span>
+          </div>
+        )}
+      </div>
+      <div className="px-7 pb-8 pt-6">
+        <h3 className="font-serif text-[1.375rem] font-medium leading-tight text-chocolate">{nome}</h3>
+        <span aria-hidden className="filete-metalico mx-auto mt-3 block h-px w-8" />
+        {descricao ? (
+          <p className="mt-3 text-[15px] leading-[1.6] text-chocolate-suave">{descricao}</p>
+        ) : null}
+      </div>
+    </article>
+  );
+}
 
 function Moldura({ children }: { children: React.ReactNode }) {
   return (
@@ -104,6 +134,11 @@ export function Resultados() {
         <SectionHeading id="titulo-resultados" rotulo="Resultados">
           <Script>Resultados</Script> que falam por si
         </SectionHeading>
+        <div className="mt-10 flex flex-wrap justify-center gap-6">
+          {trabalhos.map((t) => (
+            <TrabalhoCard key={t.nome} {...t} />
+          ))}
+        </div>
         <Reveal className="mt-8 flex justify-center">
           <a
             href={empresa.instagram}
