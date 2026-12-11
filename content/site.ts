@@ -203,6 +203,12 @@ export const categoriasServicos: CategoriaServico[] = [
       },
       {
         nome: "Bronze Esmufado",
+        imagem: {
+          src: "/imagens/servicos/bronze-esmufado.jpg",
+          alt: "Bronze esmufado, Aline Bronze",
+          largura: 900,
+          altura: 1253,
+        },
         descricao:
           "Escolha a modalidade: Bronze ao Sol ou Fotobronze. Benefício: 10% de desconto no procedimento escolhido. Você pode trazer seu próprio biquíni ou adquirir conosco o Biquíni Imita Fita por R$ 190,00. Nosso biquíni possui proteção UV, ideal para uma marquinha linda e bem definida.",
       },
