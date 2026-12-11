@@ -412,6 +412,16 @@ export const espaco = [
     legenda: "Corredor · Spa e Fototerapia",
   },
   {
+    src: "/imagens/espaco-moda-praia-leopardo.jpg",
+    alt: "Conjunto de moda praia em estampa leopardo com saída de crochê preta, em frente à parede dourada da Aline Bronze",
+    legenda: "Moda praia · Estampa leopardo",
+  },
+  {
+    src: "/imagens/espaco-moda-praia-dourado.jpg",
+    alt: "Conjunto de crochê dourado de moda praia, em frente à parede dourada da Aline Bronze",
+    legenda: "Moda praia · Crochê dourado",
+  },
+  {
     src: "/imagens/espaco-lojinha.jpg",
     alt: "Lojinha da Aline Bronze com araras de roupas coloridas, bolsas de palha, chapéu e prateleiras de produtos corporais",
     legenda: "Lojinha · Moda e acessórios",
