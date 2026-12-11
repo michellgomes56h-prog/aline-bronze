@@ -201,6 +201,11 @@ export const categoriasServicos: CategoriaServico[] = [
         descricao:
           "Marquinha saudável é gradativa. Cada sessão é uma etapa: desenha, define, pigmenta e intensifica.",
       },
+      {
+        nome: "Bronze Esmufado",
+        descricao:
+          "Escolha a modalidade: Bronze ao Sol ou Fotobronze. Benefício: 10% de desconto no procedimento escolhido. Você pode trazer seu próprio biquíni ou adquirir conosco o Biquíni Imita Fita por R$ 190,00. Nosso biquíni possui proteção UV, ideal para uma marquinha linda e bem definida.",
+      },
     ],
   },
   {
