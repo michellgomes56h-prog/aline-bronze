@@ -492,7 +492,7 @@ export const navLinks = [
  * Para incluir uma foto depois, troque `imagem: null` por `{ src, alt, largura, altura }`.
  */
 export type Trabalho = { nome: string; descricao?: string; imagem: Imagem | null };
-export const trabalhos: Trabalho[] = [{ nome: "Spa Gestante", imagem: null }];
+export const trabalhos: Trabalho[] = [{ nome: "Spa Gestante", imagem: "/imagens/spa.gestante.jpg.jpeg" }];
 
 export type SessaoAvulsa = { nome: string; preco: string };
 
