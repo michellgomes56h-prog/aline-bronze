@@ -1,30 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Great_Vibes, Montserrat } from "next/font/google";
 import { BookingProvider } from "@/components/booking/booking-context";
 import { empresa } from "@/content/site";
 import { openingHoursSpecification } from "@/lib/horarios";
 import "./globals.css";
-
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["500", "600"],
-  display: "swap",
-});
-
-const greatVibes = Great_Vibes({
-  variable: "--font-great-vibes",
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-});
 
 // Defina NEXT_PUBLIC_SITE_URL com o domínio final (ex.: https://alinebronze.com.br).
 const siteUrl =
@@ -88,10 +66,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html
       lang="pt-BR"
-      className={`${cormorant.variable} ${greatVibes.variable} ${montserrat.variable}`}
+      style={{ "--font-cormorant": '"Cormorant Garamond", Georgia, serif', "--font-great-vibes": '"Great Vibes", cursive', "--font-montserrat": '"Montserrat", Arial, sans-serif' } as React.CSSProperties}
       suppressHydrationWarning
     >
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Great+Vibes&amp;family=Montserrat:wght@400;500;600&amp;display=swap" />
         {/* Marca que o JS está ativo: só então as entradas animadas começam escondidas. */}
         {/* Trava de segurança: se o JS não hidratar em 3s (navegador antigo, rede ruim), mostra tudo sem animação. */}
         <script
