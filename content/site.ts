@@ -502,7 +502,18 @@ export const navLinks = [
  * Para incluir uma foto depois, troque `imagem: null` por `{ src, alt, largura, altura }`.
  */
 export type Trabalho = { nome: string; descricao?: string; imagem: Imagem | null };
-export const trabalhos: Trabalho[] = [{ nome: "Spa Gestante", imagem: { src: "/imagens/spa.gestante.jpg.jpeg", alt: "Spa Gestante — Aline Bronze", largura: 738, altura: 935 } }];
+export const trabalhos: Trabalho[] = [
+  { nome: "Spa Gestante", imagem: { src: "/imagens/spa.gestante.jpg.jpeg", alt: "Spa Gestante — Aline Bronze", largura: 738, altura: 935 } },
+  {
+    nome: "Biquíni de fita ou de tecido",
+    imagem: {
+      src: "/imagens/trabalho-biquini-fita-tecido.jpg",
+      alt: "Arte comparando biquíni de fita e biquíni de tecido no bronzeamento, Aline Bronze",
+      largura: 1136,
+      altura: 1385,
+    },
+  },
+];
 
 export type SessaoAvulsa = { nome: string; preco: string };
 
