@@ -303,6 +303,18 @@ export const categoriasServicos: CategoriaServico[] = [
           altura: 1600,
         },
       },
+      {
+        nome: "Decapagem Corporal",
+        preco: "R$ 140,00",
+        imagem: {
+          src: "/imagens/servicos/decapagem-corporal.jpg",
+          alt: "Pôster da decapagem corporal, Aline Bronze",
+          largura: 913,
+          altura: 1600,
+        },
+        descricao:
+          "A decapagem corporal auxilia diretamente no rejuvenescimento da pele, clareando manchas causadas pela exposição solar, além de remover as células mortas e acelerar a produção de novas células.",
+      },
     ],
   },
   {
