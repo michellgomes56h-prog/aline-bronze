@@ -388,6 +388,11 @@ export const cuidadoIncluso = {
 /** Fotos do espaço (só as fotos enviadas pela Aline aparecem no site). */
 export const espaco = [
   {
+    src: "/imagens/espaco-bronze-natural.jpg",
+    alt: "Área externa de bronzeamento natural da Aline Bronze com espreguiçadeiras",
+    legenda: "Área de bronzeamento natural",
+  },
+  {
     src: "/imagens/espaco-recepcao-fenix-hd.jpg",
     alt: "Recepção da Aline Bronze com poltrona creme, coluna dourada com a logo e a parede da Cabine Fênix",
     legenda: "Recepção · Cabine Fênix – Bronzeamento Premium",
