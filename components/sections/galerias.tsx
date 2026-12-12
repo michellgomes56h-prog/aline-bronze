@@ -97,6 +97,15 @@ export function Cosmeticos() {
   return (
     <section id="cosmeticos" aria-labelledby="titulo-cosmeticos" className="bg-champanhe py-20 md:py-32">
       <div className="mx-auto max-w-6xl px-6 md:px-10">
+        <div className="relative mx-auto mb-12 aspect-[3/4] w-full max-w-sm overflow-hidden border border-dourado/40 md:mb-14">
+          <Image
+            src="/imagens/cosmeticos-capa.jpg"
+            alt="Aline Bronze com os produtos Body Splash, Óleo Corporal e Perfume Capilar da linha Aline Bronze Cosméticos"
+            fill
+            sizes="(min-width: 768px) 384px, 82vw"
+            className="object-cover object-[center_30%]"
+          />
+        </div>
         <SectionHeading id="titulo-cosmeticos" rotulo="Aline Bronze Cosméticos">
           Cuidado para levar <Script>para casa</Script>
         </SectionHeading>
